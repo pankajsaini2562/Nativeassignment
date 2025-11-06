@@ -1,3 +1,30 @@
+Snapshot
+
+<img width="972" height="523" alt="image" src="https://github.com/user-attachments/assets/81d675e0-c74b-4915-8626-a686e83983b8" />
+
+<img width="796" height="490" alt="image" src="https://github.com/user-attachments/assets/dc0cae96-486c-4fde-b83d-43e24de221d2" />
+
+
+
+
+<img width="792" height="489" alt="image" src="https://github.com/user-attachments/assets/ab76b515-26da-4676-a01d-7bc31c81c838" />
+
+<img width="837" height="492" alt="image" src="https://github.com/user-attachments/assets/4f4b858f-eacb-4326-80ef-c3b9f892d620" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
